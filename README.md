@@ -1,26 +1,25 @@
-# 👋 Hi, I'm Tanishk Singh Yadav  
+#  Hi, I'm Tanishk Singh Yadav  
 
 🎓 B.Tech CS & Mathematics @ IIIT Delhi  
 💻 Interested in Systems, Backend & Full-Stack Development  
 🚀 Strong in DSA, Java, C/C++, Operating Systems  
 
----
-
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=TANISHK24581&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)
 
 ---
 
 # 🔥 GitHub Streak & Contributions
 
-![](https://nirzak-streak-stats.vercel.app/?user=TANISHK24581&theme=transparent&hide_border=false)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=TANISHK24581&theme=transparent&hide_border=false" alt="Tanishk's GitHub Streak" />
+</p>
 
 ---
 
 # 💻 Most Used Languages
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TANISHK24581&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TANISHK24581&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+</p>
 
 ---
 
